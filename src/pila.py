@@ -7,3 +7,4 @@ class Pila:
 
     def desapilar(self):
         return self._datos.pop()
+    def tamanio(self): return len(self._datos)
